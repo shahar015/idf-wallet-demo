@@ -1,0 +1,26 @@
+{
+  "id": "/idf-wallet-demo/",
+  "start_url": "/idf-wallet-demo/",
+  "scope": "/idf-wallet-demo/",
+  "name": "הארנק הצה״לי",
+  "short_name": "הארנק הצה״לי",
+  "lang": "he",
+  "dir": "rtl",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/idf-wallet-demo/apple-touch-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/idf-wallet-demo/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
